@@ -2,6 +2,8 @@
 
 ## Current local iteration
 
+The latest checkpoint is **v0.6.0-local**, continuing on `work/comm502-final`. It adds an exact reconstruction of the default logistic estimates, a frozen-model 256-film 2014–15 stress test, a prior cast/director history ablation, and a revised 4:35 story/demo presentation grounded in Karan's curiosity about entertainment. The original six-slide v0.5 deck remains saved separately.
+
 `work/comm502-final` contains the December 1 classroom iteration. The public demo and remote `main` remain at v0.4.0 until this branch is reviewed and intentionally pushed/merged. The published version is preserved at `checkpoint-2026-12-01-before-final` and in an ignored ZIP snapshot. Serve this branch on port 8766 to compare it with the published site.
 
 New locally: a four-stop guided route, optional course-theory disclosures, a three-question comprehension reflection with minimal opt-in JSON export, a volunteer review protocol, and a separate chronological probability-calibration investigation. No real participant sessions have been collected. Game predictions and the published work-sample PDF retain their v0.4.0 values and scope.
@@ -69,6 +71,10 @@ Scoring uses `100 * (1 - (forecast_probability - binary_outcome)^2)` per film. T
 - `python3 scripts/check_public_site.py`: checks deployable relative links, the work-sample PDF, and portfolio counts against exported data. Forecast checks also verify calibration-band boundaries and membership for every film/target estimate.
 - `node tests/learning.test.cjs`: checks reflection grading, invalid responses, and the minimal response-export schema.
 - `.venv/bin/python tests/test_calibration.py`: checks chronological partitions, independently refits the mappings, independently verifies target-order projection, recomputes metrics, and verifies that incumbent data files are unchanged.
+- `.venv/bin/python tests/test_model_audit.py`: checks the later-period cohort/protocol, source integrity, all exported metrics, exact model calculations, and exclusion of later outcomes from frozen inputs.
+- `node tests/model-audit.test.cjs`: checks the readable probability-score transformation and invalid inputs.
+
+Rebuild the fixed-protocol later-period test and exact explanations with `.venv/bin/python scripts/build_model_audit.py`. Read `research/later-period-protocol.md` first. The 256 included films are new model-evaluation rows from the existing TMDB catalog; 198 further rows in those years lack usable finances. On this selected cohort, the richer model makes 147/256 correct calls versus 140/256 for the constant rule, but its probability score is slightly lower (74.62 versus 75.22/100). The uncertainty interval spans no difference. All models and thresholds are reported. No model is promoted after this stress test, and no expert-forecast comparison or new independent source is claimed.
 
 Rebuild the separate experiment with `.venv/bin/python scripts/build_calibration.py` after extracting the TMDB raw CSVs. It fixes richer logistic C=0.1 and compares unchanged, sigmoid, and isotonic mappings using an earlier selection period. Final comparison arms share a base fitted through 2004 and mapping window 2005–08. This deliberately differs from the incumbent model refit through 2008; compare arms within the experiment, not across those different training protocols. Default-target score improves from 74.94 to 75.26 out of 100 on the reused historical test; 5× deteriorates slightly. See `public/data/calibration-experiment.json` for all predictions, windows, metrics, hashes, and caveats. No external benchmark or across-the-board probability improvement is claimed.
 

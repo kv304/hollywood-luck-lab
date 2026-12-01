@@ -1,5 +1,11 @@
 # COMM 502 presentation
 
+## Current story/demo revision
+
+Use `Hollywood_Luck_Lab_Story_Demo.pptx`, `story-talk-track.md`, and `live-demo-runbook.md` for the current presentation. The six-slide story targets 4:35 with a 25-second buffer. It starts with Karan's curiosity, then connects a film forecast, exact model explanation, later-period stress test, career framing, and executive chronology. Participant feedback follows the presentation. The tables are native/editable and derive their numbers from the exported audit. `build_story_deck.mjs` rebuilds this version using the same bundled runtime configuration below. The earlier deck and narration remain as saved v0.5.0 material.
+
+## Earlier v0.5.0 presentation
+
 Six slides, a 496-word narration, and a target of 4 minutes 30 seconds. The professor's maximum is five minutes. The script covers the project, why Karan chose it, theory integration, current evidence, and remaining work. Timings are planned; rehearse aloud with a timer.
 
 The final editable PowerPoint is versioned alongside this README, with an identical delivery copy in the private class workspace at `../Final/Hollywood_Luck_Lab_COMM502_Presentation.pptx` relative to the repository root. Source and image citations are in each slide's speaker notes. `talk-track.md` contains the timed script and evidence boundaries.

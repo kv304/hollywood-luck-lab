@@ -4,14 +4,14 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="Five movies. One studio chair. Test your box-office instincts against a real-data baseline, then open Hollywood’s executive case files.">
   <meta name="theme-color" content="#271245"><title>Hollywood Luck Lab — Can you call the hits?</title>
-  <link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="research.css"><link rel="stylesheet" href="learning.css">
+  <link rel="stylesheet" href="studio.css?v=c82d9aca35a4"><link rel="stylesheet" href="research.css?v=0efb267d17a2"><link rel="stylesheet" href="learning.css?v=802b8863901a"><link rel="stylesheet" href="model-audit.css?v=b96d612d6066">
 </head>
 <body>
   <a class="skip-link" href="#play">Skip to the game</a>
   <header class="topbar"><div class="wrap topbar-inner">
     <a class="brand" href="#" aria-label="Hollywood Luck Lab home"><span class="brand-icon" aria-hidden="true">✳</span><span>HOLLYWOOD<strong>LUCK LAB<span class="brand-dot">.</span></strong></span></a>
     <nav aria-label="Main navigation"><a href="#play">Play the slate</a><a href="#case-files">Exec files</a><a href="#people">People</a><a href="#data-room">The data room</a></nav>
-    <a class="project-about-link" href="portfolio.html">About this project ↗</a><a class="version-link" href="classic/index.html" title="Open the saved original prototype">V5 <span>↗ V1</span></a>
+    <a class="project-about-link" href="portfolio.html">About this project ↗</a><a class="version-link" href="classic/index.html" title="Open the saved original prototype">V6 <span>↗ V1</span></a>
   </div></header>
   <main>
     <noscript><p class="wrap">Enable JavaScript to play. The <a href="data/model-report.json">model report</a> is available as a standalone file.</p></noscript>
@@ -40,7 +40,7 @@
       <div class="explorer-meta"><p id="explore-count" aria-live="polite"></p><span>Archived figures · 2009–2013 · not current box office</span></div><div id="movie-grid" class="movie-grid"></div><button id="show-more" class="button outline">Show more movies <span aria-hidden="true">↓</span></button>
     </section>
 
-    <section id="data-room" class="data-room" aria-labelledby="data-title"><div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span class="section-number lavender">05</span> THE DATA ROOM</p><h2 id="data-title">Better context.<br> <em>Measured gains.</em></h2></div><p>The probability comes from records, not a dial.<br> Open the hood. Keep your skepticism.</p></div><div id="data-summary"></div><div id="calibration-experiment"></div>
+    <section id="data-room" class="data-room" aria-labelledby="data-title"><div class="wrap"><div class="section-heading"><div><p class="eyebrow"><span class="section-number lavender">05</span> THE DATA ROOM</p><h2 id="data-title">Does the forecast<br> <em>hold up?</em></h2></div><p>The probability comes from records, not a dial.<br> Open the hood. Keep your skepticism.</p></div><div id="model-stress-test"></div><div id="data-summary"></div><div id="calibration-experiment"></div>
       <div class="data-accordions">
         <details><summary>What is a “hit” in this game?</summary><p>The game asks whether reported worldwide theatrical gross reached <strong>2.5× reported production budget</strong>. This is an adjustable comparison rule, not an industry definition of profit or break-even. Theater shares, marketing, financing, taxes, and later revenue are absent. The backlot lets you try 1× and 5× too.</p></details>
         <details><summary>Where does the data come from—and what was removed?</summary><p>We use the financial columns of <a href="https://github.com/fivethirtyeight/data/tree/master/bechdel" target="_blank" rel="noopener noreferrer">FiveThirtyEight’s publicly released Bechdel dataset</a>, originally assembled for a different research question. It is a selected historical sample, not a census of films. Bechdel labels are not model inputs. Of 1,794 records, 51 shared ambiguous financial signatures and 17 lacked usable financial fields. We exclude these 68 rows instead of silently correcting them.</p><p>The source labels one field <code>intgross</code>; its values for cross-checked films are worldwide totals. We use it as reported worldwide gross and do not add domestic gross again. The downloaded snapshot, checksums, and exclusion report are preserved. Other errors can remain.</p></details>
@@ -64,11 +64,11 @@
       <a class="reading-card mint-card" href="https://www.oscars.org/events/deconstructing-gravity" target="_blank" rel="noopener noreferrer"><span>THE ACADEMY <b>↗</b></span><h3>Movie magic<br> is engineering.</h3><p>How Gravity’s filmmakers built the illusion.</p><small>Production story · craft beyond the gross</small></a>
     </div></section>
   </main>
-  <footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">✳</span><span>HOLLYWOOD<strong>LUCK LAB.</strong></span></a><p>For the love of movies.<br> And a little less certainty.</p><div><a href="classic/index.html">Saved version 1 ↗</a><span>COMM 502 · Prototype v0.5.0-local</span></div></div>
+  <footer class="footer"><div class="wrap"><div class="footer-top"><a class="brand" href="#"><span class="brand-icon" aria-hidden="true">✳</span><span>HOLLYWOOD<strong>LUCK LAB.</strong></span></a><p>For the love of movies.<br> And a little less certainty.</p><div><a href="classic/index.html">Saved version 1 ↗</a><span>COMM 502 · Prototype v0.6.0-local</span></div></div>
     <p class="portfolio-footer"><a href="portfolio.html">Project overview & work sample ↗</a> · <a href="methodology.html">Methodology ↗</a> · <a href="https://github.com/kv304/hollywood-luck-lab">Source code ↗</a></p><details class="credits" id="source-credits"><summary>Sources, image credits & design references</summary><div id="credits-content"></div></details><p class="footer-note">An educational prototype. Historical figures, not live box office. No accounts. No uploaded responses. Data © FiveThirtyEight, CC BY 4.0. Movie artwork belongs to its respective rights holders.</p>
   </div></footer>
   <aside id="guided-tour" class="guided-tour" aria-label="Guided tour" hidden></aside>
   <dialog id="movie-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close movie details">×</button><div id="dialog-content"></div></dialog>
   <div id="status" class="sr-only" role="status" aria-live="polite"></div>
-  <script src="data/model-data.js"></script><script src="assets/manifest.js"></script><script src="editorial.js"></script><script src="forecast.js"></script><script src="cases.js"></script><script src="case-expansion.js"></script><script src="executives.js"></script><script src="data/calibration-data.js"></script><script src="research.js"></script><script src="studio.js"></script><script src="data/people-data.js"></script><script src="people.js"></script><script src="learning.js"></script>
+  <script src="data/model-data.js?v=6de1246642d1"></script><script src="assets/manifest.js?v=687f927b07e5"></script><script src="editorial.js?v=a6a1a36b69a5"></script><script src="forecast.js?v=ed178bda6cbf"></script><script src="cases.js?v=4e5622cc96d7"></script><script src="case-expansion.js?v=af1a66949e83"></script><script src="executives.js?v=aefcc8bcf4af"></script><script src="data/calibration-data.js?v=951b4b18b8b2"></script><script src="data/model-audit-data.js?v=342d30a8d660"></script><script src="model-audit.js?v=cbfecd44fe32"></script><script src="research.js?v=f06495f716f1"></script><script src="studio.js?v=e9ad2adefc78"></script><script src="data/people-data.js?v=cfcffb65afdb"></script><script src="people.js?v=f664e9e26029"></script><script src="learning.js?v=defb1f6f8ec3"></script>
 </body></html>

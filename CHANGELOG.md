@@ -55,6 +55,19 @@ Preserve published v0.4.0 at annotated tag `checkpoint-2026-12-01-before-final` 
 
 Validation: existing model/research/forecast/simulation checks; new mapping refits, independent projection and metric checks; reflection and export-schema checks; static assets and JavaScript syntax. Browser review covers all tour steps and previous/close/finish, correct and revised reflection responses, minimal export, reset/reload, calibration disclosure, and 390px layout. Artificial QA responses are not participant findings.
 
+## v0.6.0-local — Curiosity, model scrutiny, and one demo story — December 1, 2026
+
+Preserve v0.5.0-local at `checkpoint-2026-12-01-before-model-story`. Continue locally on `work/comm502-final`; no push or production deployment.
+
+- Reconstruct the default logistic estimate from the fitted intercept, standardized inputs, and coefficients. A synthetic reference plus four ordered groups exactly reproduces each of the 538 raw estimates; target-order adjustments remain explicit. Add “Why this forecast?” after a round so explanations remain accessible without completing five films.
+- Record a fixed cohort/protocol before its first metric calculation, then evaluate frozen pipelines on all 256 positive-finance TMDB films from 2014–15. Preserve and display the 198 missing-finance exclusions. All methods and 1×/2.5×/5× targets remain visible. This is a new modeling cohort from an existing catalog, not an independent financial source.
+- Add a fixed-model earlier cast/director history ablation, paired intervals, and full prediction/protocol/source exports. At 2.5×, richer context makes 147/256 correct calls versus 140 for the constant rule but scores slightly worse on probability quality, 74.62 versus 75.22/100. At 5× its probability score is higher, 84.44 versus 82.37. Compare pipelines within each target, not raw scores across different event rates. No model is promoted or tuned after this test.
+- Replace the data-room promise of gains with a question about whether the forecast holds up. Show scope, uncertainty, and the distinction between prediction, causality, and expert judgment. No dated expert forecasts have been collected.
+- Rebuild the six-slide presentation as a 4:35 story grounded in Karan's entertainment curiosity. Connect a film judgment, exact probability explanation, target definitions, career framing, and an executive timeline. Native editable evidence tables and speaker notes derive from the audited data. Add timed live-demo cues and short answers for model questions. Retain the earlier deck separately.
+- Fingerprint root-page JS/CSS assets and check their hashes to prevent stale mixed scripts during local review and future releases.
+
+Validation: 17 Python model/research/calibration/audit checks, independent legacy JavaScript probability verification, reflection/simulation/score checks, static links and asset hashes, and JavaScript syntax. Browser review covers the post-outcome dialog, exact Inception reconstruction, all target selectors, ablation intervals, and desktop/mobile layout. Original game predictions and prior calibration outputs retain their recorded hashes. Participant feedback is planned after the presentation; an independent source and dated expert forecasts remain future research.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.

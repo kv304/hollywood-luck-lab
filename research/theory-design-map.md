@@ -25,3 +25,4 @@ Course PDFs remain in the private class workspace and are not copied into the pu
 - Implemented: guided navigation, theory disclosures, three-question feedback with optional minimal JSON export, and a volunteer protocol.
 - Not yet completed: volunteer sessions, a de-identified findings summary, revisions based on actual participants, or a genuinely new external model benchmark.
 - Calibration investigation: separately reproducible chronological mapping comparison, with both improvements and deterioration reported. Existing game forecasts remain unchanged.
+- December 1 extension: exact default-logistic reconstruction and a fixed-protocol 256-film 2014–15 stress test with a cast/director-history ablation. This is a new modeling cohort from the existing catalog, not an independent external source. See `modeling-findings.md`. Participant feedback follows the presentation.
