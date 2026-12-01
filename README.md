@@ -1,5 +1,13 @@
 # Hollywood Luck Lab
 
+## Current local iteration
+
+`work/comm502-final` contains the December 1 classroom iteration. The public demo and remote `main` remain at v0.4.0 until this branch is reviewed and intentionally pushed/merged. The published version is preserved at `checkpoint-2026-12-01-before-final` and in an ignored ZIP snapshot. Serve this branch on port 8766 to compare it with the published site.
+
+New locally: a four-stop guided route, optional course-theory disclosures, a three-question comprehension reflection with minimal opt-in JSON export, a volunteer review protocol, and a separate chronological probability-calibration investigation. No real participant sessions have been collected. Game predictions and the published work-sample PDF retain their v0.4.0 values and scope.
+
+The six-slide classroom presentation and its timed script are documented under `presentation/`. `research/theory-design-map.md` connects the design to assigned concepts; `research/usability-protocol.md` provides the next human review. These materials distinguish implementation from untested effects.
+
 **[Project overview and public demo](https://kv304.github.io/hollywood-luck-lab/portfolio.html)** · [Open the lab](https://kv304.github.io/hollywood-luck-lab/index.html) · [Methodology](https://kv304.github.io/hollywood-luck-lab/methodology.html) · [One-page work sample](https://kv304.github.io/hollywood-luck-lab/work-sample/Karan_Verma_Hollywood_Luck_Lab_Work_Sample.pdf)
 
 **Karan Verma · USC COMM 502 · Working prototype.** The central product question is how to make film-performance evidence and uncertainty understandable through interaction. This portfolio demonstrates an inspectable product and modeling workflow; the observed predictive gain is modest and uncertain.
@@ -59,6 +67,10 @@ Scoring uses `100 * (1 - (forecast_probability - binary_outcome)^2)` per film. T
 - `.venv/bin/python tests/test_research.py`: independently refits selected richer models, verifies displayed metrics and explanation sensitivities, tests future-outcome exclusion and validation cutoffs, threshold ordering, earlier comparables, joins, and career aggregates.
 - `node tests/simulation.test.cjs`: checks the retained original sandbox's random streams and tie treatment.
 - `python3 scripts/check_public_site.py`: checks deployable relative links, the work-sample PDF, and portfolio counts against exported data. Forecast checks also verify calibration-band boundaries and membership for every film/target estimate.
+- `node tests/learning.test.cjs`: checks reflection grading, invalid responses, and the minimal response-export schema.
+- `.venv/bin/python tests/test_calibration.py`: checks chronological partitions, independently refits the mappings, independently verifies target-order projection, recomputes metrics, and verifies that incumbent data files are unchanged.
+
+Rebuild the separate experiment with `.venv/bin/python scripts/build_calibration.py` after extracting the TMDB raw CSVs. It fixes richer logistic C=0.1 and compares unchanged, sigmoid, and isotonic mappings using an earlier selection period. Final comparison arms share a base fitted through 2004 and mapping window 2005–08. This deliberately differs from the incumbent model refit through 2008; compare arms within the experiment, not across those different training protocols. Default-target score improves from 74.94 to 75.26 out of 100 on the reused historical test; 5× deteriorates slightly. See `public/data/calibration-experiment.json` for all predictions, windows, metrics, hashes, and caveats. No external benchmark or across-the-board probability improvement is claimed.
 
 Browser QA covers a five-round run, model help, slider updates, scoring, replay, blind mode, export activation, archive search, changing targets, detail dialogs, executive dossier reveals, source panels, and a 390-pixel responsive layout. See the changelog for limitations.
 

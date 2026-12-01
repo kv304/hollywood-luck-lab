@@ -30,6 +30,9 @@ def main():
     people=json.loads((PUBLIC/'data/people.json').read_text())['people']
     assert report['holdout']['n']==len(movies)==538
     assert len(people)==2671
+    experiment=json.loads((PUBLIC/'data/calibration-experiment.json').read_text())
+    assert len(experiment['predictions'])==538
+    assert experiment['protocol']['final']['counts']==[840,348,538]
     assert (PUBLIC/'work-sample/Karan_Verma_Hollywood_Luck_Lab_Work_Sample.pdf').read_bytes().startswith(b'%PDF')
     print('Static assets and relative links resolve, including under a GitHub Pages repository prefix.')
     print('Portfolio counts match the exported evaluation and career datasets.')

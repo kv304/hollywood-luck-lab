@@ -42,6 +42,19 @@ Add a per-film reliability disclosure: compare the relevant forecast band's aver
 
 Validation: original model checks, independent richer-model refits and leakage/explanation checks, JavaScript probability/calibration-band and simulation checks, portable asset/link checks, browser checks of reliability disclosures and outcome guidance, responsive portfolio review, and a rendered one-page PDF inspection. Earlier saved versions remain available.
 
+## v0.5.0-local — Theory, comprehension, and calibration investigation — December 1, 2026
+
+Preserve published v0.4.0 at annotated tag `checkpoint-2026-12-01-before-final` and ZIP before editing. Work on local branch `work/comm502-final`; do not push or change the public release during review.
+
+- Add a four-stop tour with previous/next/close controls and keyboard escape, retaining the user's current game and filter state.
+- Add optional concept-to-affordance disclosures after the core experience: intuitive/deliberate thinking, framing, availability/confirmation, and chronological attribution. Distinguish a metric change from a replication of equivalent-choice framing experiments.
+- Add a voluntary three-question reflection on probability, gross/profit, and causal credit, with explanatory feedback, reset, and a minimal JSON download. Responses stay in memory, clear on reload, and never upload to the owner. Feedback/export clear when an answer changes.
+- Prepare a volunteer protocol and explicit theory/design map. No participant sessions, study results, or learning effect are claimed.
+- Add a separate calibration pipeline and data-room investigation. Selection uses base <=2000, mapping 2001–04, validation 2005–08. Final evaluation uses base <=2004, mapping 2005–08, and 538 films from 2009–13. Both arms share the same base model and receive outcome-free monotonic target projection. At 2.5×, sigmoid selection improves probability score from 74.94 to 75.26/100; the 5× result deteriorates slightly. The historical test is reused. Preserve incumbent game predictions and source hashes.
+- Prepare six presentation slides, 496 spoken words, and a 4:30 timing plan. Actual volunteer evaluation and a genuinely new external model sample remain future work. Cloud deck saves failed, so the presentation is delivered as an editable local PowerPoint.
+
+Validation: existing model/research/forecast/simulation checks; new mapping refits, independent projection and metric checks; reflection and export-schema checks; static assets and JavaScript syntax. Browser review covers all tour steps and previous/close/finish, correct and revised reflection responses, minimal export, reset/reload, calibration disclosure, and 390px layout. Artificial QA responses are not participant findings.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.

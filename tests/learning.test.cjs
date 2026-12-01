@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {questions,grade}=require('../public/learning.js');
+assert.equal(new Set(questions.map(q=>q.id)).size,3);
+assert.equal(grade(questions.map(q=>q.answer)).correct,3);
+assert.equal(grade(questions.map(q=>(q.answer+1)%3)).correct,0);
+for(const invalid of [[],[0,1],[0,1,3],[0,NaN,2],['0',1,2],null])assert.throws(()=>grade(invalid),RangeError);
+const receipt=grade([1,2,0]);
+assert.equal(receipt.items.length,3);
+assert.deepEqual(Object.keys(receipt).sort(),['activity','correct','items','purpose','schemaVersion','total'].sort());
+assert.match(receipt.purpose,/not evidence/);
+console.log('Comprehension feedback, invalid responses, and minimal export checks passed.');
