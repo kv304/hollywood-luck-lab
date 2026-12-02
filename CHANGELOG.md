@@ -68,6 +68,12 @@ Preserve v0.5.0-local at `checkpoint-2026-12-01-before-model-story`. Continue lo
 
 Validation: 17 Python model/research/calibration/audit checks, independent legacy JavaScript probability verification, reflection/simulation/score checks, static links and asset hashes, and JavaScript syntax. Browser review covers the post-outcome dialog, exact Inception reconstruction, all target selectors, ablation intervals, and desktop/mobile layout. Original game predictions and prior calibration outputs retain their recorded hashes. Participant feedback is planned after the presentation; an independent source and dated expert forecasts remain future research.
 
+## v0.6.1-local — Presenter coaching and synchronized demo cues — December 1, 2026
+
+Refine the six-scene narration to 458 spoken words with light humor, explicit A/B/C signposts, and a staged future roadmap. Add four-tab preparation instructions and exact actions aligned to each passage. Share the same script source between the clean rehearsal copy, evidence notes, and PowerPoint speaker notes. Add a plain-English modeling guide covering Inception’s reconstructed 39%, the synthetic reference versus constant baseline, probability scores versus accuracy, later-period comparisons, and uncertainty. Predictions, data, and app behavior are unchanged. This presentation-only checkpoint remains local and is not published.
+
+Validation: all six slide renders reviewed; PowerPoint package, layout, font, native-table, and first-party import checks passed. Six speaker-note scripts and action cues match the JSON source; displayed stress-test scores checked against the exported audit. Timings remain planned pending an aloud rehearsal.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.
