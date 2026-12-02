@@ -1,49 +1,53 @@
-# One story in less than five minutes
+# Hollywood Luck Lab: live presentation route
 
-Target: 4:35. Rehearse with the actual device and a timer. The script is in `story-talk-track.md`. Each live action replaces the slide's demonstration; do not describe the slide and repeat the entire interaction.
+439 spoken words. Planned finish: 4:40, including clicks and brief pauses; maximum: 5:00. Rehearse aloud with the actual laptop and a timer. Read `rehearsal-script.md`; the bracketed cues are not spoken. `story-talk-track.md` adds sources and evidence boundaries.
 
 ## Prepare before class
 
-Use the local demo, not the older public GitHub Pages release. Start the server if needed:
+Open the updated six-slide deck in presentation mode, starting on slide 1: Mark Canton, the three posters, and Over $1.1B. Keep slide 6 ready for the close. Canton is a presentation vignette, not an app dossier; do not search for him in the executive browser.
+
+Use the current local demo, not the older public release. Start the server if needed:
 
 ```sh
 python3 -m http.server 8766 --bind 127.0.0.1 --directory "/Users/karanverma/Documents/USC_classes/COMM502/hollywood-luck-lab/public"
 ```
 
-Prepare four browser tabs, left to right, so you do not have to hunt for navigation during the talk:
+Prepare four browser tabs, left to right:
 
-1. **Home / game:** http://127.0.0.1:8766/index.html. Leave the hero visible at the start. The first film is Inception. You can scroll to Play the slate and click Take the chair before class, then return to the hero without refreshing.
-2. **Model check:** http://127.0.0.1:8766/index.html#model-stress-test. Leave the gross mark at 2.5x. Position the table so the Same chance and Current richer context rows are visible. Know where the selector is for changing to 5x.
-3. **Career:** http://127.0.0.1:8766/index.html#people. Search Tom Cruise. Leave Reported gross selected and the career profile in view. The metric selector sits above the profile; keep it nearby. Refreshing clears these selections.
-4. **Executive:** http://127.0.0.1:8766/index.html#case-files. Search Rich Ross, select him, choose Need more evidence, and reveal the next chapter before class. Position the year timeline around 2011-2012. You will explain this case rather than run its separate Nemo forecast question during the talk.
+1. **Inception game:** http://127.0.0.1:8766/index.html#play. Select Posters on and click Take the chair before class. Leave the first Inception forecast ready, without locking a prediction. Keep its probability controls visible; skip the homepage tour.
+2. **Model check:** http://127.0.0.1:8766/index.html#model-stress-test. Start at 2.5x and position the Same chance and Current richer context rows with the gross-mark selector nearby.
+3. **Career:** http://127.0.0.1:8766/index.html#people. Search Tom Cruise, open his profile, select Reported gross, and position the comparison insight with its metric selector nearby.
+4. **Executive:** http://127.0.0.1:8766/index.html#case-files. Select Rich Ross, choose Need more evidence, and Reveal the next chapter before class. Position the 2011-2012 timeline in view. You are explaining this chronology, not running the separate Captain Nemo forecast question.
 
-Keep the six-slide PowerPoint ready as a fallback. It contains the same calculations and timeline. If a click stalls, continue from that slide immediately. Narrate either the live action or its slide, not both. Use `rehearsal-script.md` as the clean speaking copy; `story-talk-track.md` adds full evidence notes.
+Do not refresh after preparing the tabs; refreshing clears these selections. Keep the deck available throughout. If a click stalls, switch to the corresponding slide and continue; do not narrate both versions.
 
-## Exact screen cues matched to the script
+## Script-to-screen cues
 
-| Time and opening words | Screen | What to do while speaking | Stop before |
-| --- | --- | --- | --- |
-| 0:00-0:30: “I’ve always been curious…” | Tab 1, home hero | Show the title, movie posters, and Play your slate. Pause briefly after the studio joke. | Do not tour every section yet |
-| 0:30-1:25: “A is engagement…” | Tab 1, Play the slate | Take the chair if needed. Use the 60% preset and Lock my forecast. Show the outcome beside your call. When you say “open the calculation,” choose Why this forecast?, then expand Rebuild this 39% estimate. Point to the final 39%; you need not read all five steps. | Do not play the remaining four movies or open every sensitivity |
-| 1:25-2:15: “Of course, my model also needs a performance review…” | Tab 2, Same question. Later films. | At 2.5x, point to 75.22 for Same chance and 74.62 for Current richer context. At “better at five times,” switch to 5x and point to 82.37 versus 84.44. These are probability scores, not accuracy percentages. | Do not read all five models, bootstrap bounds, or the earlier audit |
-| 2:15-3:00: “B is interaction…” | Tab 3, Tom Cruise career | Point to the largest-gross/largest-multiple insight. Switch the metric from Reported gross to Gross / budget once. Point to the five-film shuffle while mentioning it; click only if you are comfortably on time. | Do not open a new film, change decades, or browse all people |
-| 3:00-3:55: “C is understanding…” | Tab 4, Rich Ross timeline | Point to February 2011 planning, April 2012 departure, and May 2012 release. Pause after the group-project line. Source links are available if asked after the talk. | Do not read the whole Nemo story or open the source PDF |
-| 3:55-4:35: “After this presentation…” | Final slide, or remain on the executive screen | Describe the staged roadmap. Participant feedback comes next, then independent/newer data, then locked pre-release predictions. | Do not run the comprehension quiz during the five-minute talk |
+| Time / spoken cue | Screen and action | Limit |
+| --- | --- | --- |
+| **0:00-0:55:** “Imagine getting fired…” | **Slide 1.** Show the three posters while naming the films. Point to 1996 for the dismissal, then Over $1.1B for combined gross. Pause after the contract joke. At “Before judging Hollywood’s executives,” switch to browser **Tab 1**. | One slide, no audience vote or source browsing. |
+| **0:55-1:50:** “A is engagement…” | **Tab 1: Inception.** At “I enter 60 percent,” choose 60% and Lock my forecast. Point to the separate user/model forecasts, then the recorded 5.2x outcome. At “inspect the calculation,” choose Why this forecast? and expand Rebuild this 39% estimate. | One movie only. Do not read every calculation row. **Slide 2** is the fallback. |
+| **1:50-2:30:** “My model also needs a performance review…” | **Tab 2: later-film test.** At 2.5x compare Same chance 75.22 with richer context 74.62. At “better at five times,” change to 5x: 82.37 versus 84.44. Compare within each target. | Skip the other model rows and detailed intervals. **Slide 3** is the fallback. |
+| **2:30-3:10:** “B is interaction…” | **Tab 3: Tom Cruise.** Point to the historical selection insight. At “Changing the measure,” switch from Reported gross to Gross / budget. Mention the five-film shuffle without running it. | Do not change actors, open films, or shuffle. **Slide 4** is the fallback. |
+| **3:10-4:00:** “C is understanding…” | **Tab 4: Rich Ross.** Point to April 2012 departure, May 2012 release, and then the earlier February 2011 planning entry. Pause after the group-project joke. | No Nemo side task or external source pages. **Slide 5** is the fallback. |
+| **4:00-4:40:** “After this presentation…” | **Slide 6**, or stay on the timeline if switching would interrupt you. Point to feedback, newer independent data, and future locked forecasts. End on the evidence question. | Finish with 20 seconds remaining. No reflection quiz during the talk. |
 
-## Timing and fallback
+## Timing and recovery
 
-The script is about 460 words, leaving space for clicks and short laugh pauses. The target is 4:35, not a measured rehearsal. Read it aloud with the actual laptop and a timer. After a joke, one small pause is enough; keep going if nobody laughs.
+The spoken script takes about 3:31 at 125 words per minute before clicks and pauses. The 4:40 plan allows roughly 69 seconds for those actions; this is a planning estimate, not an observed rehearsal. One short pause after each joke is enough. Continue if nobody laughs.
 
-If the model table is difficult to show within the time, use slide 3's three-row comparison instead. If you reach 3:50 before the executive scene, summarize its three dates from slide 5 and move to the close. The last 25 seconds before the maximum are a buffer.
+If you reach **3:50 before the executive scene**, use the short ending below from slide 5 and move straight to slide 6:
 
-Keep the optional theory disclosures, three-question reflection, broader archive, all eight case files, source downloads, and detailed model comparisons available for questions afterward. The timed route demonstrates the main experience without pretending to exhaust every feature.
+> “Rich Ross left Disney in April 2012; Avengers opened in May, after a production plan discussed in 2011. The timeline adds context without proving who caused the result. Next: participant feedback, better data, and forecasts locked before release.”
 
-## Language to keep precise
+That is 38 words (about 20 seconds at 125 words/minute), leaving space to close before five minutes. If an action fails, switch to its slide immediately; do not troubleshoot during the presentation.
 
-- “Gross reached a comparison mark,” not “the studio made this profit.”
-- “The fitted model's associations,” not “the causes of success.”
-- “A later-period stress test on an existing catalog,” not “an independent external benchmark.”
-- “The sample challenges an intuition,” not “the model beat Hollywood experts.”
-- “I will gather participant feedback after this presentation,” not “users learned from the prototype.”
+Keep the theory guide, reflection, full movie archive, all case files, downloads, and detailed model checks for questions afterward.
 
-The classroom can supply reactions after the five-minute talk. Ask what was confusing and which comparison changed their interpretation. Record or summarize responses only with permission using the prepared volunteer protocol.
+## Keep the claims precise
+
+- The Canton example concerns a slate developed under an earlier team; the three hits do not prove he alone created their success, that dismissal was wrong, or that randomness was the only explanation.
+- The $1.1B statement concerns combined worldwide theatrical gross, not studio revenue or profit. Source and historical totals are in slide 1 notes and `rehearsal-script.json`.
+- Your slider choice does not enter the model. The app compares two separate forecasts with an already recorded historical outcome.
+- Model explanations describe fitted associations, not causes. The later sample is a stress test from an existing catalog with a changed financial source, not an independent external benchmark.
+- No dated expert forecast comparison or completed participant study is claimed. Gather participant feedback after the presentation using the prepared volunteer protocol.

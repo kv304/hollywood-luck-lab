@@ -1,0 +1,26 @@
+{
+  "jerry-maguire": {
+    "path": "presentation/assets/jerry-maguire.jpg",
+    "page": "https://en.wikipedia.org/wiki/Jerry_Maguire",
+    "url": "https://upload.wikimedia.org/wikipedia/en/e/ea/Jerry_Maguire_movie_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "sha256": "00daa38ffe0766fa4197472c08cfc87506bc804295abe1c1b7b8271876bf111e",
+    "credit": "Theatrical poster \u00a9 respective rights holders; Wikipedia page image, educational classroom reference.",
+    "retrieved": "2026-12-02"
+  },
+  "men-in-black": {
+    "path": "presentation/assets/men-in-black.jpg",
+    "page": "https://en.wikipedia.org/wiki/Men_in_Black_(1997_film)",
+    "url": "https://upload.wikimedia.org/wikipedia/en/f/fb/Men_in_Black_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "sha256": "ac5d7d57311e9c8edad36b2d66cd3208c022d2afc50b307bea371aa1770eae7e",
+    "credit": "Theatrical poster \u00a9 respective rights holders; Wikipedia page image, educational classroom reference.",
+    "retrieved": "2026-12-02"
+  },
+  "air-force-one": {
+    "path": "presentation/assets/air-force-one.jpg",
+    "page": "https://en.wikipedia.org/wiki/Air_Force_One_(film)",
+    "url": "https://upload.wikimedia.org/wikipedia/en/2/2a/Air_Force_One_%28movie_poster%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "sha256": "b8b152cbad90e3f7de8fb2de1a89ffb90dd12ab4cda0f5992227f66823a9475c",
+    "credit": "Theatrical poster \u00a9 respective rights holders; Wikipedia page image, educational classroom reference.",
+    "retrieved": "2026-12-02"
+  }
+}

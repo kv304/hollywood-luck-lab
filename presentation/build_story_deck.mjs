@@ -23,10 +23,16 @@ function notes(s,i){s.speakerNotes.text=`${scripts[i].time}; target ${scripts[i]
 function table(s,values,x,y,w,h,widths,dark=false){const t=s.tables.add({rows:values.length,columns:values[0].length,left:x,top:y,width:w,height:h,columnWidths:widths,values});t.borders.assign({fill:dark?'#70548a':'#d8c9e2',width:1});for(let r=0;r<values.length;r++)for(let c=0;c<values[0].length;c++){const cell=t.getCell(r,c);cell.fill=r===0?(dark?'#4a2d63':'#eadef4'):(dark?palette.deep:palette.cream);cell.text.style={fontFamily:'Arial',fontSize:26,color:dark?palette.cream:palette.deep,bold:r===0||c>0};}return t;}
 
 let s=slide(palette.deep);
-text(s,'Hollywood\nLuck Lab',70,145,740,230,88,palette.cream,true);
-text(s,'My curiosity about entertainment,\nexplored through data and communication',75,420,740,115,31,palette.coral);
-text(s,'Karan Verma\nUSC COMM 502',75,600,650,65,24,palette.muted);
-await image(s,'public/assets/avengers.jpg',900,100,290,440);notes(s,0);
+text(s,'HOLLYWOOD LUCK LAB',70,50,1140,55,30,palette.muted,true);
+text(s,'Fired before\nthe hits arrived',65,145,565,170,60,palette.cream,true);
+text(s,'Mark Canton · Sony\nDismissed in 1996',70,345,530,85,30,palette.coral);
+text(s,'Over $1.1B',70,460,530,85,66,palette.cream,true);
+text(s,'Combined worldwide gross of three films\nalready in the pipeline',75,555,550,75,25,palette.muted);
+for (const [file,label,x] of [['jerry-maguire','Jerry Maguire\n1996',650],['men-in-black','Men in Black\n1997',845],['air-force-one','Air Force One\n1997',1040]]) {
+  await image(s,`presentation/assets/${file}.jpg`,x,185,175,265);
+  text(s,label,x,475,180,85,25,palette.cream,true);
+}
+text(s,'Karan Verma · USC COMM 502    |    Selected historical example; gross is not profit',75,660,1140,40,23,palette.muted);notes(s,0);
 
 s=slide();text(s,scripts[1].title,65,55,1150,85,54,palette.deep,true);
 await image(s,'public/assets/inception.jpg',70,170,285,427);
@@ -66,7 +72,7 @@ text(s,'Public v0.4.0. The current modeling and story iteration remains local.',
 for(let i=0;i<deck.slides.items.length;i++){const png=await deck.export({slide:deck.slides.items[i],format:'png',scale:1});await fs.writeFile(path.join(output,`slide-${i+1}.png`),new Uint8Array(await png.arrayBuffer()));}
 await (await PresentationFile.exportPptx(deck)).save(path.join(output,'candidate.pptx'));
 const words=scripts.reduce((n,s)=>n+s.text.split(/\s+/).length,0);
-await fs.writeFile(path.join(root,'presentation/story-talk-track.md'),`# Hollywood Luck Lab: curiosity, evidence, and interpretation\n\nSix slides. Target 4:35 including transitions, with a 25-second buffer. ${words} spoken words (about ${(words/125).toFixed(1)} minutes at 125 words/minute before pauses). Rehearse aloud with a timer. Each demo action replaces its screenshot walkthrough; do not narrate both. Participant feedback follows the presentation.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\nDemo cue: ${s.cue}\n\n${s.text}\n\nSources and boundaries: ${s.source}`).join('\n\n')}\n`);
-await fs.writeFile(path.join(root,'presentation/rehearsal-script.md'),`# Hollywood Luck Lab: speaking script\n\n${words} spoken words. Six scenes, led by the live demo with slides as a fallback. Target 4:35 including actions and short laugh pauses. Rehearse with a timer. Only the paragraphs below are spoken; bracketed cues are stage directions. Use one prepared action per scene or its slide fallback.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\n[${s.cue}]\n\n${s.text}`).join('\n\n')}\n`);
-await fs.writeFile(path.join(output,'story-metadata.json'),JSON.stringify({slides:6,spokenWords:words,targetSeconds:275,tableSlides:[2,3,5],sourceAuditSha256:audit.protocolSha256},null,2));
-console.log(JSON.stringify({slides:6,spokenWords:words,targetSeconds:275,candidate:path.join(output,'candidate.pptx')}));
+await fs.writeFile(path.join(root,'presentation/story-talk-track.md'),`# Hollywood Luck Lab: curiosity, evidence, and interpretation\n\nSix slides. Target 4:40 including transitions, with a 20-second buffer. ${words} spoken words (about ${(words/125).toFixed(1)} minutes at 125 words/minute before pauses). Rehearse aloud with a timer. Each demo action replaces its screenshot walkthrough; do not narrate both. Participant feedback follows the presentation.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\nDemo cue: ${s.cue}\n\n${s.text}\n\nSources and boundaries: ${s.source}`).join('\n\n')}\n`);
+await fs.writeFile(path.join(root,'presentation/rehearsal-script.md'),`# Hollywood Luck Lab: speaking script\n\n${words} spoken words. Six scenes, led by the live demo with slides as a fallback. Target 4:40 including actions and short laugh pauses. Rehearse with a timer. Only the paragraphs below are spoken; bracketed cues are stage directions. Use one prepared action per scene or its slide fallback.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\n[${s.cue}]\n\n${s.text}`).join('\n\n')}\n`);
+await fs.writeFile(path.join(output,'story-metadata.json'),JSON.stringify({slides:6,spokenWords:words,targetSeconds:280,tableSlides:[2,3,5],sourceAuditSha256:audit.protocolSha256},null,2));
+console.log(JSON.stringify({slides:6,spokenWords:words,targetSeconds:280,candidate:path.join(output,'candidate.pptx')}));

@@ -74,6 +74,12 @@ Refine the six-scene narration to 458 spoken words with light humor, explicit A/
 
 Validation: all six slide renders reviewed; PowerPoint package, layout, font, native-table, and first-party import checks passed. Six speaker-note scripts and action cues match the JSON source; displayed stress-test scores checked against the exported audit. Timings remain planned pending an aloud rehearsal.
 
+## v0.6.2-local — Canton opening and shorter live script — December 2, 2026
+
+Replace the introduction with the documented Mark Canton dismissal/inherited-slate reversal, three sourced movie posters, and combined historical worldwide gross over $1.1B. Connect the hook to Karan’s entertainment curiosity and immediately to the Inception forecast. Tighten the other scenes to 439 spoken words; retain explicit A/B/C, model limitations, and future stages. Synchronize all script copies and slide notes to a 4:40 plan with 20 seconds of buffer. Update the four-tab setup, exact spoken/action triggers, slide fallbacks, and an emergency close. The opening is a presentation vignette; no Canton app case or new model functionality is claimed. Previous versions remain saved; no push.
+
+Validation: six slide renders reviewed; package/layout/font/native-table/import checks passed. All six note texts and action cues match the shared script; 439 words and 280 planned seconds verified. Poster hashes and the three-film gross sum checked. Actual duration still requires an aloud rehearsal.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.
