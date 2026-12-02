@@ -1,6 +1,6 @@
 # Hollywood Luck Lab: live presentation route
 
-439 spoken words. Planned finish: 4:40, including clicks and brief pauses; maximum: 5:00. Rehearse aloud with the actual laptop and a timer. Read `rehearsal-script.md`; the bracketed cues are not spoken. `story-talk-track.md` adds sources and evidence boundaries.
+449 spoken words. Planned finish: 4:40, including clicks and brief pauses; maximum: 5:00. Rehearse aloud with the actual laptop and a timer. Read `rehearsal-script.md`; the bracketed cues are not spoken. `story-talk-track.md` adds sources and evidence boundaries.
 
 ## Prepare before class
 
@@ -30,11 +30,11 @@ Do not refresh after preparing the tabs; refreshing clears these selections. Kee
 | **1:50-2:30:** “My model also needs a performance review…” | **Tab 2: later-film test.** At 2.5x compare Same chance 75.22 with richer context 74.62. At “better at five times,” change to 5x: 82.37 versus 84.44. Compare within each target. | Skip the other model rows and detailed intervals. **Slide 3** is the fallback. |
 | **2:30-3:10:** “B is interaction…” | **Tab 3: Tom Cruise.** Point to the historical selection insight. At “Changing the measure,” switch from Reported gross to Gross / budget. Mention the five-film shuffle without running it. | Do not change actors, open films, or shuffle. **Slide 4** is the fallback. |
 | **3:10-4:00:** “C is understanding…” | **Tab 4: Rich Ross.** Point to April 2012 departure, May 2012 release, and then the earlier February 2011 planning entry. Pause after the group-project joke. | No Nemo side task or external source pages. **Slide 5** is the fallback. |
-| **4:00-4:40:** “After this presentation…” | **Slide 6**, or stay on the timeline if switching would interrupt you. Point to feedback, newer independent data, and future locked forecasts. End on the evidence question. | Finish with 20 seconds remaining. No reflection quiz during the talk. |
+| **4:00-4:40:** “The ideas behind the design…” | **Slide 6**, or stay on the timeline if switching would interrupt you. Briefly recap the theories and data rules. At “Next comes,” point to feedback, newer independent data, and future locked forecasts. End on the evidence question. | Finish with 20 seconds remaining. No reflection quiz during the talk. |
 
 ## Timing and recovery
 
-The spoken script takes about 3:31 at 125 words per minute before clicks and pauses. The 4:40 plan allows roughly 69 seconds for those actions; this is a planning estimate, not an observed rehearsal. One short pause after each joke is enough. Continue if nobody laughs.
+The spoken script takes about 3:36 at 125 words per minute before clicks and pauses. The 4:40 plan allows roughly 64 seconds for those actions; this is a planning estimate, not an observed rehearsal. One short pause after each joke is enough. Continue if nobody laughs.
 
 If you reach **3:50 before the executive scene**, use the short ending below from slide 5 and move straight to slide 6:
 

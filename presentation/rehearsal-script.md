@@ -1,6 +1,6 @@
 # Hollywood Luck Lab: speaking script
 
-439 spoken words. Six scenes, led by the live demo with slides as a fallback. Target 4:40 including actions and short laugh pauses. Rehearse with a timer. Only the paragraphs below are spoken; bracketed cues are stage directions. Use one prepared action per scene or its slide fallback.
+449 spoken words. Six scenes, led by the live demo with slides as a fallback. Target 4:40 including actions and short laugh pauses. Rehearse with a timer. Only the paragraphs below are spoken; bracketed cues are stage directions. Detailed development-principles notes are for Q&A after the talk.
 
 ## 1. Fired before the hits arrived (0:00-0:55)
 
@@ -34,6 +34,6 @@ C is understanding. Back to our opening question: who gets the credit? Rich Ross
 
 ## 6. Curiosity, with evidence (4:00-4:40)
 
-[FINAL SLIDE — Switch to slide 6. Point to the three roadmap lines as you say feedback, newer data, and locked forecasts. If switching would interrupt you, stay on the timeline. Finish by 4:40; preserve the last 20 seconds before the five-minute maximum.]
+[FINAL SLIDE — Switch to slide 6. Keep the evidence question visible while briefly recapping the theories and data rules. At “Next comes,” point to the three roadmap lines. Finish by 4:40; preserve the last 20 seconds before the five-minute maximum. The detailed development-principles notes are for questions afterward, not another spoken section.]
 
-After this presentation, I’ll gather participant feedback and revise confusing parts. Next comes newer, independently sourced data. Later, I want to lock forecasts before release and compare audiences, models, and recorded expert judgments fairly. That comparison hasn’t happened yet. I developed this prototype with documented AI assistance. It’s my way of exploring entertainment while asking: what story does the evidence actually support?
+The ideas behind the design are intuitive and deliberate thinking, framing, and selective evidence. For the data, I kept forecasts separate from outcomes, checked a simple baseline, and protected the time split. Gross isn’t profit; association isn’t causation. Next comes participant feedback, newer independent data, and eventually forecasts locked before release. I developed this prototype with documented AI assistance. My entertainment curiosity became a question: what story does the evidence actually support?

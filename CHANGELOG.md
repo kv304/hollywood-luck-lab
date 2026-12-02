@@ -80,6 +80,12 @@ Replace the introduction with the documented Mark Canton dismissal/inherited-sla
 
 Validation: six slide renders reviewed; package/layout/font/native-table/import checks passed. All six note texts and action cues match the shared script; 439 words and 280 planned seconds verified. Poster hashes and the three-film gross sum checked. Actual duration still requires an aloud rehearsal.
 
+## v0.6.3-local — Theory and data development notes — December 2, 2026
+
+Update the existing editable presentation Page in place, preserving its six slides and element IDs. The final speaker notes now include a 72-word theory/data closing and a fuller Q&A reference: intuitive/deliberate reasoning, framing, available/selective evidence, attribution, A/B/C, target definitions, chronological evaluation, leakage, baselines, probability scoring/calibration, causality, source gaps, and reproducibility. The full timed script is 449 words and retains the 4:40 plan; detailed supporting notes are not spoken. Synchronize the local script, runbook, and source builder, and record the saved Page revision and notes hash. Earlier PowerPoint copies remain preserved at v0.6.2; no app/model changes or push.
+
+Verification: saved Page state 2 read back; exact final notes match, slide/element IDs retained, six slide renders inspected. Script copies, 449-word count, and 280 planned seconds checked. Timing remains a rehearsal estimate.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.
