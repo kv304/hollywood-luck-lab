@@ -86,6 +86,12 @@ Update the existing editable presentation Page in place, preserving its six slid
 
 Verification: saved Page state 2 read back; exact final notes match, slide/element IDs retained, six slide renders inspected. Script copies, 449-word count, and 280 planned seconds checked. Timing remains a rehearsal estimate.
 
+## v0.6.4-local — Named theories and reference slide — December 2, 2026
+
+Explicitly name the Elaboration Likelihood Model alongside System 1/System 2, framing effects, availability/representativeness heuristics, confirmation bias, and attribution reasoning in the development-principles file, distinguishing formal theory from related cognitive concepts. Add sources and feature mappings. ELM is an interpretive framework for the existing design; no persuasion route or learning effect is claimed. Append an editable theory/data table as slide 7 in the existing presentation Page, with the detailed notes, while preserving all original slide/shape IDs. It is for Q&A after the six-scene 4:40 talk; the 449 spoken words are unchanged. Keep Page revision, notes, and reusable seven-slide source synchronized; no app/model changes or push.
+
+Verification: Page revision 3 read back, original slide/shape IDs retained, reference table remains native/editable, and slides 6–7 rendered and inspected. The six timed paragraphs still total 449 words and 280 planned seconds.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.

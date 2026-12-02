@@ -19,7 +19,7 @@ Prepare four browser tabs, left to right:
 3. **Career:** http://127.0.0.1:8766/index.html#people. Search Tom Cruise, open his profile, select Reported gross, and position the comparison insight with its metric selector nearby.
 4. **Executive:** http://127.0.0.1:8766/index.html#case-files. Select Rich Ross, choose Need more evidence, and Reveal the next chapter before class. Position the 2011-2012 timeline in view. You are explaining this chronology, not running the separate Captain Nemo forecast question.
 
-Do not refresh after preparing the tabs; refreshing clears these selections. Keep the deck available throughout. If a click stalls, switch to the corresponding slide and continue; do not narrate both versions.
+Do not refresh after preparing the tabs; refreshing clears these selections. Slide 7 is the theory/data reference for Q&A after the timed talk. Stop the narration on slide 6; do not add a seventh timed scene. Keep the deck available throughout. If a click stalls, switch to the corresponding slide and continue; do not narrate both versions.
 
 ## Script-to-screen cues
 

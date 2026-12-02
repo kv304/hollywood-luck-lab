@@ -2,6 +2,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
+import {addTheoryReference} from './add_theory_reference.mjs';
 const root=process.cwd(),runtime=process.env.LUCK_ARTIFACT_RUNTIME;
 if(!runtime)throw new Error('Set LUCK_ARTIFACT_RUNTIME to the bundled @oai/artifact-tool package.');
 const {Presentation,PresentationFile}=await import(pathToFileURL(path.join(runtime,'dist/artifact_tool.mjs')));
@@ -69,10 +70,13 @@ text(s,'After class: participant feedback and revisions\nNext: newer, independen
 const link=text(s,'Published demo: kv304.github.io/hollywood-luck-lab',75,605,1120,45,24,palette.muted);link.hyperlink={uri:'https://kv304.github.io/hollywood-luck-lab/portfolio.html',isExternal:true};
 text(s,'Public v0.4.0. The current modeling and story iteration remains local.',75,663,1120,40,22,palette.muted);notes(s,5);
 
+const theoryReference=JSON.parse(await fs.readFile(path.join(root,'presentation/theory-reference-slide.json'),'utf8'));
+addTheoryReference(deck,theoryReference);
+
 for(let i=0;i<deck.slides.items.length;i++){const png=await deck.export({slide:deck.slides.items[i],format:'png',scale:1});await fs.writeFile(path.join(output,`slide-${i+1}.png`),new Uint8Array(await png.arrayBuffer()));}
 await (await PresentationFile.exportPptx(deck)).save(path.join(output,'candidate.pptx'));
 const words=scripts.reduce((n,s)=>n+s.text.split(/\s+/).length,0);
-await fs.writeFile(path.join(root,'presentation/story-talk-track.md'),`# Hollywood Luck Lab: curiosity, evidence, and interpretation\n\nSix slides. Target 4:40 including transitions, with a 20-second buffer. ${words} spoken words (about ${(words/125).toFixed(1)} minutes at 125 words/minute before pauses). Rehearse aloud with a timer. Each demo action replaces its screenshot walkthrough; do not narrate both. Participant feedback follows the presentation.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\nDemo cue: ${s.cue}\n\n${s.text}\n\nSources and boundaries: ${s.source}${s.presenterNotes?`\n\n### Supporting presenter notes — Q&A only\n\n${s.presenterNotes}`:``}`).join('\n\n')}\n`);
+await fs.writeFile(path.join(root,'presentation/story-talk-track.md'),`# Hollywood Luck Lab: curiosity, evidence, and interpretation\n\nSix timed scenes plus a Q&A reference slide. Target 4:40 including transitions, with a 20-second buffer. ${words} spoken words (about ${(words/125).toFixed(1)} minutes at 125 words/minute before pauses). Rehearse aloud with a timer. Each demo action replaces its screenshot walkthrough; do not narrate both. Participant feedback follows the presentation.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\nDemo cue: ${s.cue}\n\n${s.text}\n\nSources and boundaries: ${s.source}${s.presenterNotes?`\n\n### Supporting presenter notes — Q&A only\n\n${s.presenterNotes}`:``}`).join('\n\n')}\n`);
 await fs.writeFile(path.join(root,'presentation/rehearsal-script.md'),`# Hollywood Luck Lab: speaking script\n\n${words} spoken words. Six scenes, led by the live demo with slides as a fallback. Target 4:40 including actions and short laugh pauses. Rehearse with a timer. Only the paragraphs below are spoken; bracketed cues are stage directions. Use one prepared action per scene or its slide fallback.\n\n${scripts.map((s,i)=>`## ${i+1}. ${s.title} (${s.time})\n\n[${s.cue}]\n\n${s.text}`).join('\n\n')}\n`);
-await fs.writeFile(path.join(output,'story-metadata.json'),JSON.stringify({slides:6,spokenWords:words,targetSeconds:280,tableSlides:[2,3,5],sourceAuditSha256:audit.protocolSha256},null,2));
-console.log(JSON.stringify({slides:6,spokenWords:words,targetSeconds:280,candidate:path.join(output,'candidate.pptx')}));
+await fs.writeFile(path.join(output,'story-metadata.json'),JSON.stringify({slides:deck.slides.items.length,timedSlides:6,spokenWords:words,targetSeconds:280,tableSlides:[2,3,5,7],sourceAuditSha256:audit.protocolSha256},null,2));
+console.log(JSON.stringify({slides:deck.slides.items.length,timedSlides:6,spokenWords:words,targetSeconds:280,candidate:path.join(output,'candidate.pptx')}));
