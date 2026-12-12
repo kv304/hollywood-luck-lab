@@ -1,0 +1,35 @@
+{
+  "reviewed": "2026-12-11",
+  "newSources": [
+    {
+      "source": "/Users/karanverma/Downloads/Week 9 Slides  (1).pdf",
+      "privateCourseCopy": "/Users/karanverma/Documents/USC_classes/COMM502/week9-cmc-and-aimc/Week 9 Slides.pdf",
+      "pages": 31,
+      "sha256": "7ba2b74624f757543f4c9042678a92460e9f618ac288efdb70b7503da1e40684"
+    },
+    {
+      "source": "/Users/karanverma/Downloads/Week 11 Slides new.pdf",
+      "privateCourseCopy": "/Users/karanverma/Documents/USC_classes/COMM502/week11-privacy/Week 11 Slides.pdf",
+      "pages": 26,
+      "sha256": "40cd1b9434832511351904ef2386daa51dbe7c6aefa3a386b1b9add23f8fe837"
+    },
+    {
+      "source": "/Users/karanverma/Downloads/Week 13 Slides2.pdf",
+      "privateCourseCopy": "/Users/karanverma/Documents/USC_classes/COMM502/week13-ethics/Week 13 Slides.pdf",
+      "pages": 28,
+      "sha256": "8f98c2700c3516bcd40778ca7d9db0a7655c3099338a3d99b6ad6473b9e5c279"
+    }
+  ],
+  "additionalDecksReviewed": [
+    "Week 6 Intragroup communication, 37 pages",
+    "Week 7 Social networks, 27 pages"
+  ],
+  "citationNote": "The supplied Week 11 privacy deck has a COMM 513 cover/footer despite being supplied as course material. Cite its actual week/topic and institution without silently labeling it COMM 502.",
+  "decisions": {
+    "Week 9": "Add warranting theory for externally supported executive profiles; keep its interpersonal origin explicit. Do not claim the lab is a chatbot or community.",
+    "Week 11": "Add aggregation, exclusion, privacy paradox and epistemic inequality as design/ethics lenses; do not claim deployed correction tools or analytics.",
+    "Week 13": "Apply consequentialist, deontological and virtue-ethics reasoning to specific choices, without claiming quantified utilities or a validated ethical result.",
+    "Week 6": "Use the knowledge illusion to distinguish access to explanations from actual understanding.",
+    "Week 7": "Reserve collaboration-network analysis for future work; no current network graph or centrality estimate is implemented."
+  }
+}

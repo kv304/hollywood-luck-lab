@@ -11,7 +11,7 @@ from docx.oxml.ns import qn
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT.parent / 'Final' / 'Submission'
 OUT.mkdir(parents=True, exist_ok=True)
-DOCX = OUT / 'Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Draft.docx'
+DOCX = OUT / 'Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Revised_Draft.docx'
 TITLE = 'Hollywood Luck Lab and the Communication of Film Performance'
 
 doc = Document()
@@ -125,9 +125,14 @@ doc.add_page_break()
 paragraph('References', center=True, bold=True)
 refs = [
     ('Bay, M. (2026a). ', 'Cognition (Week 3)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
-    ('Bay, M. (2026b). ', 'Emotion and affect as communication (Week 5)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
-    ('Bay, M. (2026c). ', 'HMC and HAII (Week 10)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
-    ('Bay, M. (2026d). ', 'The datafied self (Week 2)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026c). ', 'Emotion and affect as communication (Week 5)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026e). ', 'HMC and HAII (Week 10)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026i). ', 'The datafied self (Week 2)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026b). ', 'Computer mediated and AI mediated communication (Week 9)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026d). ', 'Ethics (Week 13)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026f). ', 'Intragroup communication collaboration and collective intelligence (Week 6)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
+    ('Bay, M. (2026g). ', 'Privacy (Week 11)', ' [Lecture slides]. University of Southern California.', None),
+    ('Bay, M. (2026h). ', 'Social networks and diffusion of information and innovation (Week 7)', ' [PowerPoint slides]. COMM 502, University of Southern California.', None),
     ('Dane, S. (n.d.). ', 'TMDB 5000 movie dataset', ' [Data set]. Kaggle. ', 'https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata'),
     ('FiveThirtyEight. (n.d.). ', 'Bechdel', ' [Data set]. GitHub. ', 'https://github.com/fivethirtyeight/data/tree/master/bechdel'),
     ('Kahneman, D. (2011). ', 'Thinking, fast and slow', '. Farrar, Straus and Giroux.', None),
@@ -168,13 +173,15 @@ appendix('B', 'Theory and Design Connections')
 paragraph('Table B1', bold=True, indent=False)
 paragraph('Class frameworks and specific affordances', italic=True, indent=False)
 table(['Framework or concept', 'Implemented choice', 'Evidence boundary'], [
-    ('Dual-process cognition', 'Forecast first; reveal and optional explanation', 'Does not measure System 1 or System 2'),
-    ('Base-rate reasoning', 'Constant-rate comparison beside richer models', 'Historical rate is not a universal probability'),
+    ('Cognition and base rates', 'Forecast first; inspect model and baseline', 'No measured learning effect'),
     ('Framing and selection', 'Career metric switch and five-film shuffle', 'Different measures; incomplete catalog'),
     ('TIME and HAII', 'Inspectable machine estimate, sources, and comparisons', 'Design rationale, not a measured credibility effect'),
+    ('Warranting theory', 'External sources support executive profiles', 'Curation and sources can still be biased'),
+    ('Privacy and aggregation', 'No account; limited local response storage', 'Hosting and remote images still leave traces'),
+    ('Normative ethics', 'Report limits and failures; minimize harms', 'Truthful reporting; effects remain untested'),
     ('Datafied self and affect', 'Coverage labels; approachable visual references', 'No talent score or inferred emotional state'),
 ], [1.6, 2.5, 2.4])
-paragraph('Note. The principal class sources are Bay (2026a, 2026c) and Kahneman (2011). Bay (2026b, 2026d) informs the supplementary discussion. ELM is a separate persuasion lens, not a synonym for dual-process cognition.', indent=False)
+paragraph('Note. Course sources and interpretation limits are discussed in the main text. Proposed network and correction features are not implemented.', indent=False)
 
 appendix('C', 'Model Evidence and Project Access')
 paragraph('Table C1', bold=True, indent=False)

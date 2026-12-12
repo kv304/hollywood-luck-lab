@@ -1,28 +1,30 @@
 {
   "date": "2026-12-11",
-  "status": "First complete draft for Karan review; not submitted",
-  "mainTextPages": 13,
-  "mainTextPrintedPages": "2-14",
-  "totalPages": 21,
-  "referenceStartPage": 15,
+  "status": "Expanded course-context draft for Karan review; not submitted",
+  "mainTextPages": 14,
+  "mainTextPrintedPages": "2-15",
+  "totalPages": 22,
+  "referenceStartPage": 16,
   "format": "12-point Times New Roman; double spaced; US letter; 1-inch margins",
-  "references": 14,
+  "references": 19,
+  "courseLectureDecksCited": 9,
   "figures": 3,
   "appendices": 3,
   "surveyResponses": 0,
   "syntheticParticipantDataUsed": false,
-  "visualReview": "Every page reviewed; pages 1-10 byte-identical to inspected v3 render, pages 11-21 inspected in v4",
+  "visualReview": "All 22 pages inspected from the latest render; no clipping, orphan final page, or split appendix note",
   "publicDemoStatus": "Earlier published release; identified as such in paper",
   "pdfLinks": 11,
+  "uploadOwner": "Karan",
   "files": {
-    "Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Draft.docx": {
-      "sha256": "d81815f98243bde50711a6abef2cbbad25a62cb7b1b0a07a1be080fd4bb3e558",
-      "bytes": 200644
+    "Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Revised_Draft.docx": {
+      "sha256": "d1d233f745a3240dc5df2296bd920245ff46bb47b4aa400cf41a9102c253f997",
+      "bytes": 201790
     },
-    "Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Draft.pdf": {
-      "sha256": "a11b1fa6b7ac3e0aaa245b2f9bb5773325edd43a33e8b5416883b0f55a0b54f1",
-      "bytes": 340130
+    "Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Revised_Draft.pdf": {
+      "sha256": "089657c5311f69ddeecbe2202916661262b54d0669c3ff87f018f9d7a1b61ca0",
+      "bytes": 349799
     }
   },
-  "uploadOwner": "Karan"
+  "previousVersion": "Original Final_Paper_Draft PDF/DOCX preserved; v0.6.5-local preserves its source"
 }

@@ -98,6 +98,12 @@ Record the five-page final-assignment instructions, source hash, deadline, requi
 
 Keep the final Word/PDF outputs and original assignment PDF in the private class submission folder; preserve reproducible source and a private draft snapshot. Inspect all rendered pages, verify the 10-15-page main-text requirement, Times New Roman 12/double spacing, reported model numbers, and document hyperlinks. The public demo remains the earlier release and is labeled accordingly. Karan will review and upload personally; nothing is submitted, emailed, pushed, or deployed.
 
+## v0.6.6-local — Expanded class-theory paper — December 11, 2026
+
+Review all pages of the newly supplied Week 9, 11 and 13 decks and the available Week 6-7 decks. Add warranted profile evidence, aggregation/exclusion and privacy paradox, epistemic inequality, normative ethics, and the knowledge illusion to the report with class-first references. Reserve social-network analysis for future work. Reassign same-year lecture citations consistently across nine decks. Expand the appendix theory matrix while retaining a one-page layout, preserve user reflections and zero-response survey status, and keep existing app/model claims unchanged.
+
+Deliver a separately named revised Word/PDF draft: 14 pages of main text and 22 total, 19 references, three figures and two appendix tables. Preserve the original draft and private v1/v2 snapshots. Verify all rendered pages, fonts/spacing, citations, numeric values and links. Save lecture PDFs only in the private course folder. Karan retains upload responsibility; no Brightspace submission, push, deployment, or presentation edit.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.
