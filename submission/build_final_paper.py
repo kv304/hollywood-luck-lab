@@ -65,12 +65,16 @@ def paragraph(text='', style=None, center=False, bold=False, italic=False, inden
     r = p.add_run(text); r.bold = bold; r.italic = italic
     return p
 
-def hyperlink(p, label, url):
+def hyperlink(p, label, url, bold=False, underline=False):
     rel = p.part.relate_to(url, 'http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink', is_external=True)
     h = OxmlElement('w:hyperlink'); h.set(qn('r:id'), rel)
     r = OxmlElement('w:r'); props = OxmlElement('w:rPr')
     fonts = OxmlElement('w:rFonts'); fonts.set(qn('w:ascii'), 'Times New Roman'); fonts.set(qn('w:hAnsi'), 'Times New Roman'); props.append(fonts)
     size = OxmlElement('w:sz'); size.set(qn('w:val'), '24'); props.append(size)
+    if bold:
+        props.append(OxmlElement('w:b'))
+    if underline:
+        u = OxmlElement('w:u'); u.set(qn('w:val'), 'single'); props.append(u)
     r.append(props); t = OxmlElement('w:t'); t.text = label; r.append(t); h.append(r); p._p.append(h)
 
 def appendix(letter, title):
@@ -195,7 +199,7 @@ table(['Gross / budget target', 'Constant-rate score', 'Richer-context score'], 
 paragraph('Note. Scores equal 100 x (1 - Brier error); higher is better. Compare pipelines within a row, not scores across targets. The 2014-2015 cohort includes 256 records with positive finances and excludes 198 others. At 2.5x the paired gain interval includes zero. The favorable 5x result is exploratory. Source: the project model audit and fixed later-period protocol.', indent=False)
 paragraph('Project access', bold=True, indent=False)
 p = paragraph('Public portfolio: ', indent=False); hyperlink(p, 'Hollywood Luck Lab overview', 'https://kv304.github.io/hollywood-luck-lab/portfolio.html')
-p = paragraph('Interactive demo: ', indent=False); hyperlink(p, 'Play and explore the lab', 'https://kv304.github.io/hollywood-luck-lab/')
+p = paragraph('Interactive demo: ', indent=False); hyperlink(p, 'Play and explore the lab', 'https://kv304.github.io/hollywood-luck-lab/', bold=True, underline=True)
 p = paragraph('Methodology: ', indent=False); hyperlink(p, 'Models, data, and limitations', 'https://kv304.github.io/hollywood-luck-lab/methodology.html')
 p = paragraph('Public code: ', indent=False); hyperlink(p, 'GitHub repository', 'https://github.com/kv304/hollywood-luck-lab')
 paragraph('Release v0.7.0 includes the exact model explanation, later-period stress test, guided tour, and optional reflection described here. To explore: forecast a film, inspect its explanation, switch a career metric, reveal an executive timeline, then compare models in the Data Room. The repository retains the protocol, source hashes, and version checkpoints. An independent financial source and completed participant review remain future work.', indent=False)

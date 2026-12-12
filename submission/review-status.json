@@ -12,18 +12,18 @@
   "appendices": 3,
   "surveyResponses": 0,
   "syntheticParticipantDataUsed": false,
-  "visualReview": "All 22 final rendered pages inspected individually; no clipping, orphan page, or split appendix note",
-  "publicDemoStatus": "Release v0.7.0 matches the report; deployment verification recorded with release",
+  "visualReview": "Page 22 demo link bold and underlined; other 21 rendered pages pixel-identical to the individually inspected final render.",
+  "publicDemoStatus": "Release v0.7.0 deployed successfully and byte-verified against the report release.",
   "pdfLinks": 13,
   "uploadOwner": "Karan",
   "files": {
     "Karan_Verma_Hollywood_Luck_Lab_Final_Paper.docx": {
-      "sha256": "f750ad1d4e9366fe207b2c69c15213790aeaf73dc610fb6d04c7d9e308a6e8de",
-      "bytes": 201865
+      "sha256": "d413c3399eb4ede3bb61bd99e41d53ae1639a5742c1e375906f6742ad33cdd4f",
+      "bytes": 201876
     },
     "Karan_Verma_Hollywood_Luck_Lab_Final_Paper.pdf": {
-      "sha256": "d300a6e69f5dcedc79c2ae18596aa5ccb5fb6e4d658fb1e3531d2fd8165bb20d",
-      "bytes": 350916
+      "sha256": "9e203181ca4b6f7d55438829c2efa967cbe9f0dc23e8196dccf514c673d4f697",
+      "bytes": 351019
     }
   },
   "previousVersion": "Original Final_Paper_Draft PDF/DOCX preserved; v0.6.5-local preserves its source"
