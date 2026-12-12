@@ -11,7 +11,7 @@ from docx.oxml.ns import qn
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT.parent / 'Final' / 'Submission'
 OUT.mkdir(parents=True, exist_ok=True)
-DOCX = OUT / 'Karan_Verma_Hollywood_Luck_Lab_Final_Paper_Revised_Draft.docx'
+DOCX = OUT / 'Karan_Verma_Hollywood_Luck_Lab_Final_Paper.docx'
 TITLE = 'Hollywood Luck Lab and the Communication of Film Performance'
 
 doc = Document()
@@ -195,8 +195,10 @@ table(['Gross / budget target', 'Constant-rate score', 'Richer-context score'], 
 paragraph('Note. Scores equal 100 x (1 - Brier error); higher is better. Compare pipelines within a row, not scores across targets. The 2014-2015 cohort includes 256 records with positive finances and excludes 198 others. At 2.5x the paired gain interval includes zero. The favorable 5x result is exploratory. Source: the project model audit and fixed later-period protocol.', indent=False)
 paragraph('Project access', bold=True, indent=False)
 p = paragraph('Public portfolio: ', indent=False); hyperlink(p, 'Hollywood Luck Lab overview', 'https://kv304.github.io/hollywood-luck-lab/portfolio.html')
+p = paragraph('Interactive demo: ', indent=False); hyperlink(p, 'Play and explore the lab', 'https://kv304.github.io/hollywood-luck-lab/')
+p = paragraph('Methodology: ', indent=False); hyperlink(p, 'Models, data, and limitations', 'https://kv304.github.io/hollywood-luck-lab/methodology.html')
 p = paragraph('Public code: ', indent=False); hyperlink(p, 'GitHub repository', 'https://github.com/kv304/hollywood-luck-lab')
-paragraph('The public portfolio and code release precede the later local modeling and theory iteration described here. The interface captures and evidence table document that work without requiring the reader to reproduce it. Retained local records include the model audit, the later-period protocol, source hashes, and version checkpoints. An independent financial source and completed participant review remain future work.', indent=False)
+paragraph('Release v0.7.0 includes the exact model explanation, later-period stress test, guided tour, and optional reflection described here. To explore: forecast a film, inspect its explanation, switch a career metric, reveal an executive timeline, then compare models in the Data Room. The repository retains the protocol, source hashes, and version checkpoints. An independent financial source and completed participant review remain future work.', indent=False)
 
 for border in list(doc.element.findall('.//' + qn('w:pBdr'))):
     border.getparent().remove(border)

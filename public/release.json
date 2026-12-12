@@ -1,0 +1,21 @@
+{
+  "version": "0.7.0",
+  "date": "2026-12-11",
+  "status": "Educational working prototype",
+  "sourceTag": "v0.7.0",
+  "features": [
+    "Five-film forecast game and historical outcomes",
+    "Exact default-model probability reconstruction",
+    "Frozen-model 256-film later-period stress test and history ablation",
+    "Separate chronological calibration investigation",
+    "Eight sourced executive or producer timelines",
+    "2671 searchable credited-career profiles",
+    "Four-stop guided tour and optional comprehension reflection"
+  ],
+  "boundaries": [
+    "Historical data; gross is not profit",
+    "Game forecasts unchanged; no newly promoted model",
+    "No completed participant responses or demonstrated learning effect",
+    "No causal estimate of executive skill, talent, or luck"
+  ]
+}

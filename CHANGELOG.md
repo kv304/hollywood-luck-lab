@@ -104,6 +104,16 @@ Review all pages of the newly supplied Week 9, 11 and 13 decks and the available
 
 Deliver a separately named revised Word/PDF draft: 14 pages of main text and 22 total, 19 references, three figures and two appendix tables. Preserve the original draft and private v1/v2 snapshots. Verify all rendered pages, fonts/spacing, citations, numeric values and links. Save lecture PDFs only in the private course folder. Karan retains upload responsibility; no Brightspace submission, push, deployment, or presentation edit.
 
+## v0.7.0 — Publish the final classroom prototype — December 11, 2026
+
+Publish the reviewed v0.5–v0.6 app additions to GitHub Pages: exact default-model explanations, the frozen 256-film later-period stress test and history ablation, separate calibration investigation, four-stop tour, theory disclosures, and optional comprehension reflection. Original game probabilities and the eight cases remain unchanged; no model is promoted and no participant or learning findings are invented.
+
+Merge the newer remote roadmap commit without overwriting its plans. Update portfolio/methodology release labels, mixed-performance wording, and the one-page work sample. Add `public/release.json` and retain earlier Git tags and private snapshots. Public deployment is explicitly authorized by the user; Brightspace upload is not performed.
+
+Finalize a separately named paper with direct portfolio/demo/methodology/source links and navigation instructions. Preserve both draft pairs. Verify 14 main-text pages and 22 total, 12pt Times New Roman/double spacing, class-first author–date references, appendix-only figures/tables, numbers, and all document links. `submission/final-checklist.md` maps the final instructions and professor's A/B/C brief to verified pages. Private paper PDFs and lecture PDFs remain outside the public site.
+
+Validation: 17 Python checks, four JavaScript check files including 1,614 independently verified legacy estimates, portable static links and stamped assets, clean diff check, desktop and 390px browser review, all 22 final paper pages inspected, and the updated one-page brief rendered. Public deployment is checked after the push before handing over the final links.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.

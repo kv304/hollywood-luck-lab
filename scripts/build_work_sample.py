@@ -46,19 +46,19 @@ def build():
     paragraph(38,356,536,'How well can we judge film performance, and what changes when we inspect the evidence?',11,15)
     left,right,width=38,320,254
     heading(left,313,'What works today')
-    y=paragraph(left,299,width,'Interactive probability forecasts and outcome reveals; a searchable career explorer; sourced executive timelines; model sensitivities, historical calibration groups, and CSV exports.',10,14)
+    y=paragraph(left,299,width,'Interactive probability forecasts and outcome reveals; a searchable career explorer; sourced executive timelines; exact model explanations, historical calibration groups, guided navigation, and an optional reflection.',10,14)
     heading(left,y-25,'Engineering and validation')
-    paragraph(left,y-39,width,'Python, NumPy, and scikit-learn data/modeling pipeline; static JavaScript interface; chronological model comparison on 538 later-release films; reproducible checks for predictions, leakage boundaries, explanations, and career aggregates.',10,14)
+    paragraph(left,y-39,width,'Python, NumPy, and scikit-learn data/modeling pipeline; static JavaScript interface; 538-film historical evaluation and a frozen-model 256-film later-period test; reproducible checks for predictions, leakage, and explanations.',10,14)
     heading(right,313,'My role and AI assistance')
     y=paragraph(right,299,width,'I shaped the questions and use cases, connected the project to communication coursework, and iterated the experience. AI assisted research, implementation, debugging, and test development. Source and validation methods are inspectable.',10,14)
     heading(right,y-25,'Scope and limitations')
-    paragraph(right,y-39,width,'Exploratory prototype using selected historical data. The observed prediction gain is modest and uncertain. Gross/budget is not profit; credited careers and timelines do not isolate ability or measure luck. No user study has established a learning benefit.',10,14)
+    paragraph(right,y-39,width,'Exploratory prototype using selected historical data. Probability comparisons are mixed; richer models do not consistently beat a simple baseline. Gross/budget is not profit; credited careers and timelines do not isolate ability or measure luck. Learning benefits remain untested.',10,14)
     c.setStrokeColor(HexColor('#d9cae4'));c.setLineWidth(.7);c.line(38,108,574,108)
     links=[('DEMO',args.site+'/portfolio.html',38),('CODE',args.repo,221),('METHODOLOGY',args.site+'/methodology.html',387)]
     for label,url,x in links:
         text(x,85,label,10,bold,purple)
         c.linkURL(url,(x,76,x+154,101),relative=0,thickness=0)
-    text(38,56,'November 2026  |  Python + JavaScript  |  Independent educational project',8.5,regular,HexColor('#6e5b7d'))
+    text(38,56,'December 2026 / v0.7.0  |  Python + JavaScript  |  Independent educational project',8.5,regular,HexColor('#6e5b7d'))
     c.save()
     deployed=ROOT/'public/work-sample'/NAME;deployed.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(output,deployed)
     print(output)

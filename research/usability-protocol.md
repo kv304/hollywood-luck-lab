@@ -12,7 +12,7 @@ Invite 3-5 willing peers with different levels of film/data familiarity. Use ano
 
 Suggested introduction: “I am reviewing a class prototype. I am testing the interface, not your film knowledge. You may skip anything. May I take anonymous notes about confusing steps? Please avoid sharing personal information.”
 
-Use the local working branch at http://127.0.0.1:8766/index.html. The public GitHub demo still contains v0.4.0 until this iteration is approved for publishing. Allow about 10 minutes per person. Start a fresh tab for each person. Do not clear anyone else's saved scores. Do not describe the theories or explain the controls before the first tasks.
+Use the public v0.7.0 demo at https://kv304.github.io/hollywood-luck-lab/ or a matching local checkout. Record the release or commit used. Allow about 10 minutes per person. Start a fresh tab for each person. Do not clear anyone else's saved scores. Do not describe the theories or explain the controls before the first tasks.
 
 ## Initial open questions
 

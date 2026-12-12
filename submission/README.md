@@ -1,6 +1,6 @@
 # COMM 502 final submission
 
-Instructions reviewed December 11, 2026. This folder records the submission requirements and the source of the revised course-context paper draft. It does not change the app or publish a new release.
+Instructions reviewed December 11, 2026. This folder records the submission requirements and the source of the final course-context paper. The user subsequently authorized publishing app release v0.7.0 and updating the paper's access links.
 
 ## Deliverables and deadline
 
@@ -38,7 +38,7 @@ The private output folder is `/Users/karanverma/Documents/USC_classes/COMM502/Fi
 | Feedback | User-reported Kahneman attribution comment incorporated cautiously |
 | Survey findings | No completed responses; no invented or simulated participant evidence |
 
-The full revised file has 22 pages including title, references, and appendices. `review-status.json` records the inspected layout and output hashes. Both the Word and PDF versions contain the same text and evidence. They are review copies, not a claim of submission.
+The final file has 22 pages including title, references, and appendices. `review-status.json` records the inspected layout and output hashes. Both the Word and PDF versions contain the same text and evidence. Preparing these files is not a claim of submission.
 
 ## User perspective incorporated
 
@@ -57,7 +57,7 @@ The full revised file has 22 pages including title, references, and appendices. 
 - [ ] Karan reviews the wording, especially personal reflection on printed pages 14-15.
 - [ ] Karan uploads the chosen PDF or DOCX to Brightspace and checks its submission receipt.
 
-The user chose to upload personally. No Brightspace action, email, Git push, or public deployment has been performed. The paper identifies the public portfolio as an earlier release; current local modeling and theory work is documented in the appendices. Publishing the current app is separate from submission and has not been authorized here.
+The user chose to upload personally. No Brightspace action or email has been performed. The user separately authorized GitHub publication of v0.7.0 on December 11. The final paper describes this release and includes direct portfolio, demo, methodology, and code links, plus a short navigation sequence. Deployment verification is recorded separately from the paper-content review.
 
 ## Rebuild
 
@@ -66,4 +66,4 @@ Use the Codex bundled Python runtime with `python-docx` and the documents skill 
 
 ## Expanded lecture review
 
-The latest outputs are the files ending in `Final_Paper_Revised_Draft.pdf` and `.docx`; the original draft files are preserved. The revision incorporates the supplied Week 9 CMC/AIMC deck (warranting), Week 11 privacy deck (aggregation, exclusion, privacy paradox and epistemic inequality), and Week 13 ethics deck (consequentialist, duty and virtue perspectives). Week 6 adds the knowledge illusion; Week 7 supports a clearly proposed collaboration-network extension. No network analysis or correction-request feature is claimed as implemented. The selected concepts and source hashes are in `lecture-review.json`. New course PDFs are preserved privately in the class folder, not committed to the repository. The Week 11 source retains its original COMM 513 cover; the paper cites its actual week/topic and institution without relabeling that cover.
+The final outputs end in `Final_Paper.pdf` and `.docx`; both earlier draft pairs are preserved. The revision incorporates the supplied Week 9 CMC/AIMC deck (warranting), Week 11 privacy deck (aggregation, exclusion, privacy paradox and epistemic inequality), and Week 13 ethics deck (consequentialist, duty and virtue perspectives). Week 6 adds the knowledge illusion; Week 7 supports a clearly proposed collaboration-network extension. No network analysis or correction-request feature is claimed as implemented. The selected concepts and source hashes are in `lecture-review.json`. New course PDFs are preserved privately in the class folder, not committed to the repository. The Week 11 source retains its original COMM 513 cover; the paper cites its actual week/topic and institution without relabeling that cover.

@@ -1,18 +1,18 @@
 # Hollywood Luck Lab
 
-## Current local iteration
+## Current release: v0.7.0
 
-The latest checkpoint is **v0.6.0-local**, continuing on `work/comm502-final`. It adds an exact reconstruction of the default logistic estimates, a frozen-model 256-film 2014–15 stress test, a prior cast/director history ablation, and a revised 4:35 story/demo presentation grounded in Karan's curiosity about entertainment. The original six-slide v0.5 deck remains saved separately.
+The December 11 release publishes the classroom iteration: exact reconstruction of the default logistic estimates, a frozen-model 256-film 2014–15 stress test, a prior cast/director history ablation, and a separate chronological calibration investigation. Game forecasts remain unchanged; no model is promoted on the later test.
 
-`work/comm502-final` contains the December 1 classroom iteration. The public demo and remote `main` remain at v0.4.0 until this branch is reviewed and intentionally pushed/merged. The published version is preserved at `checkpoint-2026-12-01-before-final` and in an ignored ZIP snapshot. Serve this branch on port 8766 to compare it with the published site.
+GitHub Pages deploys `main`. Versioned source is preserved at tag `v0.7.0`; the previous public app is retained at `v0.4.0` and `checkpoint-2026-12-01-before-final`. `public/release.json` identifies the deployed release. Earlier local milestones and the original sandbox remain available.
 
-New locally: a four-stop guided route, optional course-theory disclosures, a three-question comprehension reflection with minimal opt-in JSON export, a volunteer review protocol, and a separate chronological probability-calibration investigation. No real participant sessions have been collected. Game predictions and the published work-sample PDF retain their v0.4.0 values and scope.
+Also included: a four-stop guided route, optional course-theory disclosures, a three-question comprehension reflection with minimal opt-in JSON export, and a volunteer review protocol. No completed participant responses have been collected; no learning or engagement effect is claimed. The one-page portfolio brief summarizes the current release.
 
-The six-slide classroom presentation and its timed script are documented under `presentation/`. `research/theory-design-map.md` connects the design to assigned concepts; `research/usability-protocol.md` provides the next human review. These materials distinguish implementation from untested effects.
+The completed classroom presentation and its timed script are documented under `presentation/`. `research/theory-design-map.md` connects the design to assigned concepts; `research/usability-protocol.md` provides the next human review. These materials distinguish implementation from untested effects.
 
 **[Project overview and public demo](https://kv304.github.io/hollywood-luck-lab/portfolio.html)** · [Open the lab](https://kv304.github.io/hollywood-luck-lab/index.html) · [Methodology](https://kv304.github.io/hollywood-luck-lab/methodology.html) · [One-page work sample](https://kv304.github.io/hollywood-luck-lab/work-sample/Karan_Verma_Hollywood_Luck_Lab_Work_Sample.pdf)
 
-**Karan Verma · USC COMM 502 · Working prototype.** The central product question is how to make film-performance evidence and uncertainty understandable through interaction. This portfolio demonstrates an inspectable product and modeling workflow; the observed predictive gain is modest and uncertain.
+**Karan Verma · USC COMM 502 · Working prototype.** The central product question is how to make film-performance evidence and uncertainty understandable through interaction. This portfolio demonstrates an inspectable product and modeling workflow; predictive comparisons are mixed and do not establish a consistent advantage over a simple baseline.
 
 An entertainment-focused COMM 502 prototype: five movie forecasts, an outcome reveal, real posters and executive portraits, eight historical case files, a browsable career dataset, and inspectable model comparisons. Runs as a static site with no API key, framework, account, or backend.
 
