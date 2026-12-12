@@ -1,0 +1,64 @@
+{
+  "source": "/Users/karanverma/Downloads/502 Wed Final project instructions.pdf",
+  "sourceSha256": "8b6051048f9d985303e4ff723191bb1e107e6340a3c4cf198893e186d801ea2d",
+  "reviewed": "2026-12-11",
+  "deadline": "2026-12-11 23:59 America/Los_Angeles",
+  "format": {
+    "accepted": [
+      "PDF",
+      "DOC",
+      "DOCX"
+    ],
+    "bodyPagesMin": 10,
+    "bodyPagesMax": 15,
+    "excludedFromBodyCount": [
+      "title/front matter",
+      "references",
+      "appendices"
+    ],
+    "font": "Times New Roman",
+    "fontPt": 12,
+    "lineSpacing": 2,
+    "style": "APA"
+  },
+  "requiredSections": [
+    "introductory project summary",
+    "detailed product description",
+    "at least two theories covered in class: what, why, specific implementation",
+    "data collection, analysis methods and tools",
+    "data ethics: collection, analytical harms and possible misuse"
+  ],
+  "figures": "Place all product images/visualizations/tables in appendices and cross-reference in body",
+  "sources": "Cite class materials first; use outside sources when class materials cannot substantiate the claim",
+  "submission": "Brightspace assignment link, not email unless link fails",
+  "presentation": {
+    "minutesMax": 5,
+    "slidesRecommendedMax": "4\u20135, preferably fewer",
+    "materialsRequiredForUpload": false,
+    "note": "Existing six timed scenes/seven-slide reference deck predates this newly supplied guidance; presentation has already taken place per user. Do not retroactively claim slide-count compliance."
+  },
+  "userFeedback": {
+    "professor": "One concept on the theory slide was also mentioned by Kahneman; exact concept unspecified. Clarify related concepts and attribution without inventing specificity.",
+    "survey": "No completed classmate survey responses. Do not synthesize empirical feedback."
+  },
+  "limits": [
+    "No fabricated participants or survey findings",
+    "Do not claim measured learning or causal executive effects",
+    "Do not submit through email",
+    "No Git push or public deployment without separate authorization"
+  ],
+  "uploadOwner": "Karan; user selected personal upload on December 11",
+  "userReflection": {
+    "insights": [
+      "Limited usable/comparable entertainment data",
+      "Personal judgment is harder without remembering a known outcome",
+      "Competitive simple baseline encourages caution about predictive stories",
+      "Subjective questions can be made explicit and measurable without one objective artistic-success standard"
+    ],
+    "futureDataInterests": [
+      "Marketing spend and profitability",
+      "Streaming viewership and retention",
+      "Executive greenlights and production timelines"
+    ]
+  }
+}

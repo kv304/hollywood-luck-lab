@@ -92,6 +92,12 @@ Explicitly name the Elaboration Likelihood Model alongside System 1/System 2, fr
 
 Verification: Page revision 3 read back, original slide/shape IDs retained, reference table remains native/editable, and slides 6–7 rendered and inspected. The six timed paragraphs still total 449 words and 280 planned seconds.
 
+## v0.6.5-local — Final paper submission draft — December 11, 2026
+
+Record the five-page final-assignment instructions, source hash, deadline, required sections, course-first APA citations, formatting, and appendix rules. Prepare a complete paper with 13 pages of main text, 14 references, three figures and two editable appendix tables; 21 pages total. Anchor the theory argument in verified Week 3 cognition and Week 10 HMC/TIME-HAII material, with supplementary framing, ELM, affect and datafied-self applications. Incorporate the user's presentation feedback, lack of completed surveys, personal observations, and all three future data goals. Do not simulate respondents or claim a completed usability study.
+
+Keep the final Word/PDF outputs and original assignment PDF in the private class submission folder; preserve reproducible source and a private draft snapshot. Inspect all rendered pages, verify the 10-15-page main-text requirement, Times New Roman 12/double spacing, reported model numbers, and document hyperlinks. The public demo remains the earlier release and is labeled accordingly. Karan will review and upload personally; nothing is submitted, emailed, pushed, or deployed.
+
 ## Restore or inspect a version
 
 Every working milestone receives a Git tag and a ZIP. To inspect without replacing current work, extract the desired ZIP into a separate folder and serve its `public` directory. To restore a milestone into a new Git branch after saving current changes, use `git switch -c restore-v0.1.0 v0.1.0`. Do not use a hard reset. The version selector in the site links the playable original; ZIP files preserve the exact full source of each milestone.
